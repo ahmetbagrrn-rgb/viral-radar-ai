@@ -1,5 +1,7 @@
 # CLAUDE.md — Oturum devamlılığı
 
+> **PROJE İPTAL EDİLDİ — 28.11.2026.** Kullanıcı kararıyla Viral Radar projesi durduruldu. Zamanlanmış araştırma işi devre dışı bırakıldı (GitHub Actions → "Araştırma işi" → Enable workflow ile geri açılabilir). Aşama 2 başlamadı. Gerçek ürün verisi yok.
+
 Proje: Viral Radar AI V5.1 Ürün Bulucu. Ana talimat: `docs/PROMPT_V5.1_URUN_BULUCU.txt` (Bölüm 23 aşamalar).
 Kullanıcı: Türkçe iletişim, Android tablet, 0 TL bütçe, diğer projelerine dokunulmaz.
 

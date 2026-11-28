@@ -1,5 +1,7 @@
 # Viral Radar AI — Ürün Bulucu (V5.1, Aşama 1)
 
+> **PROJE İPTAL EDİLDİ — 28.11.2026.** Kullanıcı kararıyla Viral Radar projesi durduruldu. Zamanlanmış araştırma işi devre dışı bırakıldı (GitHub Actions → "Araştırma işi" → Enable workflow ile geri açılabilir). Aşama 2 başlamadı. Gerçek ürün verisi yok.
+
 Kullanıcının belirlediği kriterlere uyan ürünleri bulan, kanıtla değerlendiren ve sıralayan araştırma sistemi.
 Satış, sipariş, reklam yayını, içerik üretimi veya üretici iletişimi **yapmaz**.
 

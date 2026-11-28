@@ -16,3 +16,4 @@
 | 28.11.2026 | Telegram Aşama 3'e ertelendi | Aşama 1 kapsamı dışında. |
 | 28.11.2026 | Depo herkese açık kalacak (kullanıcı kararı) | Araştırma verileri ve raporlar herkes tarafından görülebilir; Actions dakikası açık depoda sınırsız ücretsiz. |
 | 28.11.2026 | Panel parolası yoksa GitHub jetonu kullanılmaz | Herkese açık panelden yetkisiz girdi ve iş tetiklemeyi önler. |
+| 28.11.2026 | Proje iptal edildi (kullanıcı kararı) | Zamanlanmış iş kapatıldı; depo ve Streamlit uygulaması silinmedi, silme kararı kullanıcıda. |
